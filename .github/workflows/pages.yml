@@ -1,5 +1,5 @@
 # Publica o site no GitHub Pages a cada envio para o main.
-# O site fica em https://icaromena13.github.io/jvimports/ (branch gh-pages).
+# O site fica em https://jvimportsmcz.com.br/ (branch gh-pages).
 name: Publicar no GitHub Pages
 
 on:
