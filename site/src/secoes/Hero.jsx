@@ -1,10 +1,10 @@
 import { useEffect, useRef, useState } from 'react'
-import { HERO, MENSAGENS } from '../dados/conteudo.js'
+import { HERO, MENSAGENS, FIM_DE_ANO } from '../dados/conteudo.js'
 import { Celular, Relogio, ImagemOpcional, FOTOS } from '../componentes/Aparelhos.jsx'
 import { Icone } from '../componentes/Icone.jsx'
 import { Escudo } from '../componentes/Marca.jsx'
 import { BotaoConversa } from '../componentes/Topo.jsx'
-import { blackAtiva } from './BlackFriday.jsx'
+import { blackAtiva, fimDeAnoAtiva } from './BlackFriday.jsx'
 import { gsap, ScrollTrigger, irPara } from '../lib/rolagem.js'
 
 const hoje = () => {
@@ -128,8 +128,12 @@ export function Hero() {
         <div className="hero__holofote" aria-hidden="true" />
         <div className="hero__texto">
           {blackAtiva() ? (
-            <a className="hero__etiqueta" href="#black-friday" onClick={(e) => { e.preventDefault(); irPara('#black-friday') }} data-revela style={{ '--i': 1 }}>
+            <a className="hero__etiqueta" href="#promocao" onClick={(e) => { e.preventDefault(); irPara('#promocao') }} data-revela style={{ '--i': 1 }}>
               <b>Black Friday</b><span className="longo">Ganhe uma garrafa personalizada</span><span className="curto">Ganhe uma garrafa de brinde</span><Icone nome="seta" />
+            </a>
+          ) : fimDeAnoAtiva() ? (
+            <a className="hero__etiqueta" href="#promocao" onClick={(e) => { e.preventDefault(); irPara('#promocao') }} data-revela style={{ '--i': 1 }}>
+              <b>{FIM_DE_ANO.etiqueta.selo}</b><span className="longo">{FIM_DE_ANO.etiqueta.longo}</span><span className="curto">{FIM_DE_ANO.etiqueta.curto}</span><Icone nome="seta" />
             </a>
           ) : (
             <p className="hero__etiqueta hero__etiqueta--fixa" data-revela style={{ '--i': 1 }}><i /><span>Loja de iPhones em Maceió · desde 2020</span></p>

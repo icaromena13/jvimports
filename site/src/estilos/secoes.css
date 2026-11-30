@@ -526,3 +526,18 @@
 .cartao--coral .anuncio__valor strong { font-size: clamp(3.2rem, 2.2rem + 3vw, 4.6rem); color: #fff; text-shadow: 0 6px 30px rgba(252, 98, 54, 0.45); }
 .cartao--coral .anuncio__valor b { font-size: clamp(1.9rem, 1.4rem + 1.2vw, 2.5rem); }
 .cartao--coral .anuncio__preco { background: linear-gradient(135deg, rgba(252, 98, 54, 0.32), rgba(252, 98, 54, 0.08)); box-shadow: inset 0 0 0 2px var(--laranja), 0 22px 50px -18px rgba(252, 98, 54, 0.95); }
+
+/* ---------- Fim de ano: mesmo cartão da Black Friday, brilho bordô e a parcela no lugar dos brindes ---------- */
+.black--fim .black__cartao { background: radial-gradient(60% 55% at 85% 40%, rgba(122, 22, 44, 0.55), transparent 70%), radial-gradient(70% 60% at 0% 0%, rgba(29, 79, 135, 0.55), transparent 70%), linear-gradient(150deg, var(--azul-900), var(--azul-950)); }
+.fim__tela { position: absolute; inset: 0; display: grid; place-items: center; background: radial-gradient(70% 50% at 50% 45%, rgba(160, 40, 70, 0.55), transparent 70%), linear-gradient(180deg, #1a0a12, #0b1b2e); }
+.fim__tela img { width: 78%; height: auto; transform: rotate(-8deg); filter: drop-shadow(0 6cqw 8cqw rgba(0, 0, 0, 0.55)); }
+.fim__fita { background: #fff; color: var(--azul-950); }
+.fim__preco { display: flex; flex-direction: column; gap: 2px; padding: 18px 20px; border-radius: 20px; background: linear-gradient(135deg, rgba(252, 98, 54, 0.32), rgba(252, 98, 54, 0.08)); box-shadow: inset 0 0 0 2px var(--laranja), 0 22px 50px -18px rgba(252, 98, 54, 0.95); }
+.fim__preco small { font-size: 13px; font-weight: 600; color: #ffd8c9; }
+.fim__valor { display: flex; align-items: baseline; gap: 10px; line-height: 0.95; }
+.fim__valor b { font-size: clamp(2rem, 1.5rem + 1.4vw, 2.7rem); font-weight: 800; color: var(--laranja); letter-spacing: -0.03em; }
+.fim__valor strong { display: inline-flex; align-items: flex-start; font-size: clamp(3.4rem, 2.4rem + 3.2vw, 5rem); font-weight: 800; color: #fff; letter-spacing: -0.05em; text-shadow: 0 6px 30px rgba(252, 98, 54, 0.45); }
+.fim__valor i { font-style: normal; font-size: 0.34em; font-weight: 700; margin: 0.34em 0.12em 0 0; color: #ffd8c9; letter-spacing: 0; }
+.fim__valor sup { position: relative; top: 0; font-size: 0.42em; margin-top: 0.12em; letter-spacing: -0.02em; }
+.fim__preco em { font-style: normal; font-size: 13px; color: var(--azul-300); }
+.fim__vantagens { grid-template-columns: repeat(3, 1fr); }

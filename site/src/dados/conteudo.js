@@ -67,6 +67,29 @@ export const BLACK = {
   capa: 'promo/garrafa-capa.jpg',
 }
 
+// Promoção de fim de ano: entra quando a Black Friday sai e some sozinha depois de 6 de janeiro.
+export const FIM_DE_ANO = {
+  de: '2026-12-01T00:00:00-03:00',
+  ate: '2027-01-07T00:00:00-03:00',
+  rotulo: 'Promoção de fim de ano · até 6 de janeiro',
+  titulo: ['Seu presente', 'de fim de ano.'],
+  texto: 'O iPhone 18 Pro Max na cor nova bordô, lacrado e com garantia estendida, parcelado do jeito que cabe no seu bolso.',
+  modelo: 'iPhone 18 Pro Max · 256 GB',
+  vezes: '18x',
+  valor: 'R$ 635,77',
+  nota: 'no cartão de crédito',
+  vantagens: [
+    { icone: 'caixa', titulo: 'Lacrado', texto: 'na caixa original' },
+    { icone: 'escudoCheck', titulo: 'Garantia', texto: 'estendida' },
+    { icone: 'moto', titulo: 'Entrega grátis', texto: 'no mesmo dia' },
+  ],
+  cta: 'Quero meu iPhone',
+  mensagem: 'Olá! Vim pelo site e quero saber mais sobre a promoção de fim de ano do iPhone 18 Pro Max em 18x de R$ 635,77.',
+  etiqueta: { selo: 'Fim de ano', longo: 'iPhone 18 Pro Max em 18x de R$ 635,77', curto: '18 Pro Max em 18x de R$ 635,77' },
+  // PENDENTE: foto que vai dentro do celular (o cliente vai mandar); sem ela, aparece o iPhone 18 Pro Max bordô
+  foto: null,
+}
+
 export const LINHA = {
   titulo: 'Trabalhamos com',
   itens: ['iPhone', 'iPad', 'MacBook', 'Apple Watch', 'AirPods', 'Android'],
