@@ -80,7 +80,8 @@ export function Relogio({ children, className = '' }) {
 // iPhone de costas (foto), também em miniatura nas telas e nas "fotos das cores" da conversa
 // Sempre um iPhone 18 Pro Max: bordô (padrão) e azul-glacial são fotos; prata e preto saem da bordô com filtro
 export function Costas({ className = '', tom }) {
-  const src = tom === 'glacial' ? FOTOS.glacial : FOTOS.bordo
+  // antigo: a foto laranja do modelo anterior (usada como "seu usado" na troca)
+  const src = tom === 'glacial' ? FOTOS.glacial : tom === 'antigo' ? FOTOS.costas : FOTOS.bordo
   return <img className={`costas ${tom ? 'costas--' + tom : ''} ${className}`} src={src} alt="" aria-hidden="true" decoding="async" />
 }
 

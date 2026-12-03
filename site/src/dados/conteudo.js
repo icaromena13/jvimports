@@ -85,7 +85,9 @@ export const FIM_DE_ANO = {
   ],
   cta: 'Quero meu iPhone',
   mensagem: 'Olá! Vim pelo site e quero saber mais sobre a promoção de fim de ano do iPhone 18 Pro Max em 18x de R$ 635,77.',
-  etiqueta: { selo: 'Fim de ano', longo: 'iPhone 18 Pro Max em 18x de R$ 635,77', curto: '18 Pro Max em 18x de R$ 635,77' },
+  // 18x de R$ 635,77 ÷ 30 dias = R$ 21,19 por dia
+  porDia: 'R$ 22',
+  etiqueta: { selo: 'Fim de ano', longo: 'iPhone 18 Pro Max por menos de R$ 22 por dia', curto: '18 Pro Max por menos de R$ 22/dia' },
   // PENDENTE: foto que vai dentro do celular (o cliente vai mandar); sem ela, aparece o iPhone 18 Pro Max bordô
   foto: null,
 }
@@ -112,11 +114,12 @@ export const CLIENTES = {
 // Os três cards de Aparelhos no formato de anúncio
 export const ANUNCIOS = {
   lacrados: {
+    // o preço do iPhone 18 Pro Max fica só na promoção do topo; aqui o gancho é a troca do usado
     selo: 'Lacrado · na caixa', icone: 'caixa',
-    modelo: 'iPhone 18 Pro Max', detalhe: '256 GB · bordô, a cor nova',
-    antes: 'a partir de', destaque: '18x', grande: 'R$ 635,77', nota: 'no cartão de crédito',
-    cta: 'Quero o meu',
-    mensagem: 'Olá! Vim pelo site e quero saber mais sobre o iPhone 18 Pro Max em 18x de R$ 635,77.',
+    modelo: 'Lacrados', detalhe: 'iPhones novos, na caixa original, prontos para ativar no seu nome',
+    antes: 'seu usado vale', destaque: '', grande: 'Entrada', nota: 'avaliamos o seu aparelho e abatemos do novo, sem custo de frete',
+    cta: 'Avaliar meu usado',
+    mensagem: 'Olá! Vim pelo site e quero avaliar meu usado na troca por um iPhone lacrado.',
   },
   seminovos: {
     selo: 'Seminovo · revisado', icone: 'bateria',

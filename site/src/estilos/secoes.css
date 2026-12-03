@@ -541,3 +541,23 @@
 .fim__valor sup { position: relative; top: 0; font-size: 0.42em; margin-top: 0.12em; letter-spacing: -0.02em; }
 .fim__preco em { font-style: normal; font-size: 13px; color: var(--azul-300); }
 .fim__vantagens { grid-template-columns: repeat(3, 1fr); }
+
+/* "menos de R$ 22/dia": o número do dia é o maior do bloco; a parcela fica embaixo como apoio */
+.fim__dia { display: flex; flex-direction: column; line-height: 0.9; }
+.fim__dia b { font-size: clamp(1.1rem, 0.9rem + 0.6vw, 1.45rem); font-weight: 800; color: var(--laranja); letter-spacing: -0.01em; text-transform: uppercase; }
+.fim__dia strong { display: inline-flex; align-items: flex-start; font-size: clamp(4.6rem, 3rem + 5vw, 7rem); font-weight: 800; color: #fff; letter-spacing: -0.06em; text-shadow: 0 8px 36px rgba(252, 98, 54, 0.5); }
+.fim__dia i { font-style: normal; font-size: 0.3em; font-weight: 700; margin: 0.38em 0.1em 0 0; color: #ffd8c9; letter-spacing: 0; }
+.fim__dia strong > span { align-self: flex-end; margin: 0 0 0.16em 0.06em; font-size: 0.3em; font-weight: 800; color: var(--laranja); letter-spacing: -0.02em; }
+.fim__parcela { margin-top: 6px; font-style: normal; font-size: 14px; color: var(--azul-300); }
+.fim__parcela b { color: #fff; font-weight: 700; }
+/* card do iPhone 18 Pro Max: mesmo destaque por dia */
+.anuncio__sufixo { align-self: flex-end; margin: 0 0 0.14em 0.06em; font-size: 0.34em; font-weight: 800; color: var(--laranja); letter-spacing: -0.02em; }
+/* tela de troca do usado no card Lacrados */
+.troca__passos { list-style: none; margin: 0; padding: 0; display: flex; flex-direction: column; gap: 2cqw; }
+.troca__passos li { display: flex; align-items: center; gap: 2.4cqw; padding: 3cqw 3.4cqw; border-radius: 4cqw; background: #fff; font-size: 3.6cqw; font-weight: 600; color: var(--tinta); box-shadow: 0 1px 4px rgba(1, 26, 49, 0.06); }
+.troca__passos i { flex: none; width: 5.6cqw; height: 5.6cqw; display: grid; place-items: center; border-radius: 50%; background: var(--laranja); color: #fff; font-style: normal; font-size: 3.2cqw; font-weight: 800; }
+.troca__passos svg { flex: none; width: 4.6cqw; height: 4.6cqw; color: var(--azul-700); }
+.app--loja .troca__passos ~ * { display: none; }
+.app--loja:has(.troca__passos) .loja__caixa { width: 30cqw; height: 30cqw; margin-bottom: 2cqw; }
+.app--loja:has(.troca__passos) .loja__produto { padding: 4cqw; }
+.loja__caixa-selo { white-space: nowrap; }

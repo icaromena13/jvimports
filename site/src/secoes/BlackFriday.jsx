@@ -100,9 +100,9 @@ function SecaoFimDeAno() {
         </div>
         <div className="black__oferta">
           <div className="fim__preco" data-revela style={{ '--i': 3 }}>
-            <small>{F.modelo} · a partir de</small>
-            <span className="fim__valor"><b>{F.vezes}</b><strong><i>R$</i>{F.valor.slice(3).split(',')[0]}<sup>,{F.valor.split(',')[1]}</sup></strong></span>
-            <em>{F.nota}</em>
+            <small>{F.modelo} por</small>
+            <span className="fim__dia"><b>menos de</b><strong><i>R$</i>{F.porDia.slice(3)}<span>/dia</span></strong></span>
+            <em className="fim__parcela">ou <b>{F.vezes} de {F.valor}</b> {F.nota}</em>
           </div>
           <ul className="black__brindes fim__vantagens">
             {F.vantagens.map((v, i) => (

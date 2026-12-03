@@ -7,26 +7,22 @@ import { useRevela, gsap } from '../lib/rolagem.js'
 
 /* ---------- telas dos três cartões ---------- */
 function TelaLacrado() {
-  // cores do iPhone 18 Pro Max: bordô (a nova), azul-glacial, prata e preto
-  const cores = [['#5c1a28', 'Bordô'], ['#b8cfe3', 'Azul-glacial'], ['#d8dadd', 'Prata'], ['#2a2b2e', 'Preto']]
+  // avaliação do usado na troca: o usado entra como parte do pagamento de um lacrado
+  const passos = [['camera', 'Mande fotos do seu aparelho'], ['conversa', 'Receba a avaliação no WhatsApp'], ['caixa', 'Use como entrada no lacrado']]
   return (
     <div className="app app--loja">
-      <div className="app__topo"><Icone nome="voltar" /><b>Lacrados</b><Icone nome="mais" /></div>
+      <div className="app__topo"><Icone nome="voltar" /><b>Troca</b><Icone nome="mais" /></div>
       <div className="loja__produto">
         <div className="loja__caixa">
-          <Costas tom="bordo" className="loja__foto" />
-          <span className="loja__caixa-selo">Lacrado</span>
+          <Costas tom="antigo" className="loja__foto" />
+          <span className="loja__caixa-selo">Seu usado</span>
         </div>
-        <p className="loja__nome">iPhone 18 Pro Max</p>
-        <p className="loja__desc">256 GB · na caixa original</p>
-        <p className="loja__preco"><small>{ANUNCIOS.lacrados.destaque}</small><b>{ANUNCIOS.lacrados.grande}</b></p>
+        <p className="loja__nome">Seu usado na troca</p>
+        <p className="loja__desc">vira entrada no seu lacrado</p>
       </div>
-      <div className="loja__cores">
-        {cores.map(([c, n], i) => <span key={n} className={i === 0 ? 'ativa' : ''} style={{ '--c': c }} title={n} />)}
-      </div>
-      <div className="loja__linhas">
-        <span><Icone nome="escudoCheck" />Garantia estendida</span>
-      </div>
+      <ul className="troca__passos">
+        {passos.map(([ic, t], k) => <li key={t}><i>{k + 1}</i><Icone nome={ic} />{t}</li>)}
+      </ul>
     </div>
   )
 }
@@ -100,7 +96,7 @@ export function Aparelhos() {
                     <p className="anuncio__detalhe">{an.detalhe}</p>
                     <a className="anuncio__preco" href={linkConversa(an.mensagem)} data-mensagem={an.mensagem} target="_blank" rel="noopener">
                       <small>{an.antes}</small>
-                      <span className={`anuncio__valor ${an.grande.length > 8 ? 'anuncio__valor--texto' : ''}`}>{an.destaque && <b>{an.destaque}</b>}<strong>{/^R\$ /.test(an.grande) ? (() => { const [r, c] = an.grande.slice(3).split(','); return <><i className="anuncio__moeda">R$</i>{r}<sup>,{c}</sup></> })() : an.grande}</strong></span>
+                      <span className={`anuncio__valor ${an.grande.length > 8 ? 'anuncio__valor--texto' : ''}`}>{an.destaque && <b>{an.destaque}</b>}<strong>{/^R\$ /.test(an.grande) ? (() => { const [r, c] = an.grande.slice(3).split(','); return <><i className="anuncio__moeda">R$</i>{r}{c && <sup>,{c}</sup>}{an.sufixo && <span className="anuncio__sufixo">{an.sufixo}</span>}</> })() : an.grande}</strong></span>
                       <em>{an.nota}</em>
                       <span className="anuncio__cta"><Icone nome="whatsapp" />{an.cta}<Icone nome="seta" /></span>
                     </a>
